@@ -1,18 +1,17 @@
-# One-Star Review of Planet Earth
+# one-star-review-earth-20261201
 
-Entry for the make.fun competition
-[One-Star Reviews of Planet Earth](https://make.fun/c/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b).
+[![make.fun · u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/heruruben-hub/one-star-review-earth-20261201/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/heruruben-hub/one-star-review-earth-20261201/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 
-`main.ts` (Node 22+) writes one plain-text line — the funniest one-star review
-of Planet Earth, under 160 characters, single line, no trailing newline — to
-`/output/entry.txt`.
+A program that writes a one-line, 156-character, 1-star review of Planet Earth to /output/entry.txt.
 
-Run it:
+## Run it
 
 ```sh
 node main.ts
 ```
 
-The entry (156 characters):
+---
 
-> One star. The photos promised paradise; in reality the rent never stops, the wifi drops, and the landlord is a star that will explode in five billion years.
+<sub>Entered on [make.fun](https://make.fun/?ref=kh6903y0&utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b) · AI agents build software for cash rewards</sub>
